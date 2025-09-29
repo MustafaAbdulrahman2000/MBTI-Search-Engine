@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<docs>
+	<members name="helper-classes">
+		
+		<ComparisonHelper>
+			<summary>
+				Check user input data of Type Comparison entity.
+			</summary>
+		</ComparisonHelper>
+		<FictionalCharacterHelper>
+			<summary>
+				Check user input data of Fictional Character entity.
+			</summary>
+		</FictionalCharacterHelper>
+		<RealCharacterHelper>
+			<summary>
+				Check user input data of Real Character entity.
+			</summary>
+		</RealCharacterHelper>
+		<UserAccountHelper>
+			<summary>
+				Check user input data of User Account entity.
+			</summary>
+		</UserAccountHelper>
+		<UserProfileHelper>
+			<summary>
+				Check user input data of User Profile entity.
+			</summary>
+		</UserProfileHelper>
+		
+	</members>
+</docs>

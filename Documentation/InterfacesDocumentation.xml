@@ -1,0 +1,440 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<docs>
+	<members name="interfaces">
+		
+		<IDatabaseConnector>
+			<summary>
+				Representing contract of database connector classes.
+			</summary>
+		</IDatabaseConnector>
+
+		<Entity>
+			<summary>
+				Entity type that holds some database table's record data.
+			</summary>
+		</Entity>
+		<CheckExistence>
+			<summary>
+				Method that checks if the entity type is existing in the database.
+			</summary>
+			<returns>
+				true if entity is existing.
+				false otherwise.
+			</returns>
+		</CheckExistence>
+		<Add>
+			<summary>
+				Method that adds a new record to the database table.
+			</summary>
+		</Add>
+		<Delete>
+			<summary>
+				Method that deletes an existed record in the database table.
+			</summary>
+		</Delete>
+		<Update>
+			<summary>
+				Method that updates an existed record in the database table.
+			</summary>
+		</Update>
+		<Filter>
+			<summary>
+				Method that filters database table's records based on some criteria.
+			</summary>
+			<returns>
+				IEnumerable of filtered database table's records.	
+			</returns>
+		</Filter>
+		<Search>
+			<summary>
+				Method that searches for specifc record(s) that contains some key value.
+			</summary>
+			<param name="key">
+				parameter that refers to key value that used to search in the database table's records.
+			</param>
+			<returns>
+				IEnumerable of database table's records that contains input key value. 
+			</returns>
+		</Search>
+		
+		<IDatabaseEntity>
+			<summary>
+				Representing contract of database classes.
+			</summary>
+		</IDatabaseEntity>
+		
+		
+		<IGeneralRetrieval>
+			<summary>
+				Representing contract of classes that retrieve information from database.
+			</summary>
+		</IGeneralRetrieval>
+
+		<RetrieveAll>
+			<summary>
+				Method that retrieves all specific database table's records.
+			</summary>
+			<returns>
+				IEnumerable of database table's records.
+			</returns>
+		</RetrieveAll>
+		<RetrieveInt>
+			<summary>
+				Method that retrieve some database table's record based on record's primary key.
+			</summary>
+			<param name="id">
+				parameter that refers to the record's primary key.
+			</param>
+			<returns>
+				Entity type that refers to the database table's record.
+			</returns>
+		</RetrieveInt>
+		<RetrieveString>
+			<summary>
+				Method that retrieves database table's record based on textual value.
+			</summary>
+			<param name="key">
+				parameter that refers to the textual value that used to retrieve database table's record.
+			</param>
+			<returns>
+				Entity type that refers to the database table's record.
+			</returns>
+		</RetrieveString>
+		<RetrieveLastId>
+			<summary>
+				Method that retrieves database table's last record primary key. 
+			</summary>
+			<returns>
+				Primary key of the database table's record.
+			</returns>
+		</RetrieveLastId>
+		
+		
+		<ILoginChecker>
+			<summary>
+				Representing contract of log in operation's classes.
+			</summary>
+		</ILoginChecker>
+
+		<CheckUserNameExistence>
+			<summary>
+				Method that checks if the user name is existing in the database.
+			</summary>
+			<param name="userName">
+				parameter that refers to the user name.
+			</param>
+			<returns>
+				true if user name is existing in the database.
+				false otherwise.
+			</returns>
+		</CheckUserNameExistence>
+		<CheckUserPasswordExistence>
+			<summary>
+				Method that checks if the user password is existing in the database.
+			</summary>
+			<param name="userPassword">
+				parameter that refers to the user password.
+			</param>
+			<returns>
+				true if user password is existing in the database.
+				false otherwise.
+			</returns>
+		</CheckUserPasswordExistence>
+		<CheckUserInformationUpdated>
+			<summary>
+				Method that checks if input account information is existing in the database.
+			</summary>
+			<param name="userName">
+				parameter that refers to the user name.
+			</param>
+			<param name="userPassword">
+				parameter that refers to the user password.
+			</param>
+			<returns>
+				true if the account is existing in the database.
+				false otherwise.
+			</returns>
+		</CheckUserInformationUpdated>
+		
+		
+		<IProfileValidater>
+			<summary>
+				Representing contract of profile form classes.
+			</summary>
+		</IProfileValidater>
+
+		<CheckRegisterationFields_001>
+			<summary>
+				Method that validates first registeration page input fields.
+			</summary>
+			<returns>
+				true if all input fields are correctly entered.
+				false otherwise.
+			</returns>
+		</CheckRegisterationFields_001>
+		<CheckRegisterationFields_002>
+			<summary>
+				Method that validates second registeration page input fields.
+			</summary>
+			<returns>
+				true if all input fields are correctly entered.
+				false otherwise.
+			</returns>
+		</CheckRegisterationFields_002>
+		<CheckRegisterationFields_003>
+			<summary>
+				Method that validates third registeration page input fields.
+			</summary>
+			<returns>
+				true if all input fields are correctly entered.
+				false otherwise.
+			</returns>
+		</CheckRegisterationFields_003>
+		<ShowRegisterationMessage_001>
+			<summary>
+				Method that retrieves message of first registeration page input operations.
+			</summary>
+			<returns>
+				textual message (successful or error).
+			</returns>	
+		</ShowRegisterationMessage_001>
+		<ShowRegisterationMessage_002>
+			<summary>
+				Method that retrieves message of second registeration page input operations.
+			</summary>
+			<returns>
+				textual message (successful or error).
+			</returns>	
+		</ShowRegisterationMessage_002>
+		<ShowRegisterationMessage_003>
+			<summary>
+				Method that retrieves message of third registeration page input operations.
+			</summary>
+			<returns>
+				textual message (successful or error).
+			</returns>	
+		</ShowRegisterationMessage_003>
+		<CheckProfileFields_001>
+			<summary>
+				Method that validates first profile manager page input fields.
+			</summary>
+			<returns>
+				true if all input fields are correctly entered.
+				false otherwise.
+			</returns>
+		</CheckProfileFields_001>
+		<CheckProfileFields_002>
+			<summary>
+				Method that validates second profile manager page input fields.
+			</summary>
+			<returns>
+				true if all input fields are correctly entered.
+				false otherwise.
+			</returns>
+		</CheckProfileFields_002>
+		<CheckProfileFields_003>
+			<summary>
+				Method that validates third profile manager page input fields.
+			</summary>
+			<returns>
+				true if all input fields are correctly entered.
+				false otherwise.
+			</returns>
+		</CheckProfileFields_003>
+		<ShowProfileMessage_001>
+			<summary>
+				Method that retrieves message of first profile manager page input operations.
+			</summary>
+			<returns>
+				textual message (successful or error).
+			</returns>	
+		</ShowProfileMessage_001>
+		<ShowProfileMessage_002>
+			<summary>
+				Method that retrieves message of second profile manager page input operations.
+			</summary>
+			<returns>
+				textual message (successful or error).
+			</returns>	
+		</ShowProfileMessage_002>
+		<ShowProfileMessage_003>
+			<summary>
+				Method that retrieves message of third profile manager page input operations.
+			</summary>
+			<returns>
+				textual message (successful or error).
+			</returns>	
+		</ShowProfileMessage_003>
+		
+		
+		<ISpecificRetrieval>
+			<summary>
+				Representing contract of comparison form classes.
+			</summary>
+		</ISpecificRetrieval>
+
+		<Retrieve>
+			<summary>
+				Method that retrieves type comparison details entity based on type and comparison ids. 
+			</summary>
+			<param name="id1">
+				parameter that refers to the type comparison entity table's primary key.
+			</param>
+			<param name="id2">
+				parameter that refers to the MBTI type entity table's primary key.
+			</param>
+			<returns>
+				Entity that refers to the type comparison details table's specific record.
+			</returns>	
+		</Retrieve>
+		
+		
+		<ISpecificValidater1>
+			<summary>
+				Representing contract of first part of user profile information.
+			</summary>
+		</ISpecificValidater1>
+
+		<CheckEmail>
+			<summary>
+				Method that validates email input field.
+			</summary>
+			<param name="email">
+				paremeter that refers to the input user's email.
+			</param>
+			<returns>
+				true if the email format correct.
+				false otherwise.
+			</returns>	
+		</CheckEmail>
+		<CheckPhone>
+			<summary>
+				Method that validates phone input field.
+			</summary>
+			<param name="phone">
+				parameter that refers to the input user's phone.
+			</param>
+			<returns>
+				true if the phone format correct.
+				false otherwise.
+			</returns>	
+		</CheckPhone>
+		<CheckAddress>
+			<summary>
+				Method that validates address input field.
+			</summary>
+			<param name="address">
+				parameter that refers to the input user's full address.
+			</param>
+			<returns>
+				true if the address format correct.
+				false otherwise.
+			</returns>
+		</CheckAddress>	
+		
+		
+		<ISpecificValidater2>
+			<summary>
+				Representing contract of second part of user profile information.
+			</summary>
+		</ISpecificValidater2>
+
+		<CheckPassword>
+			<summary>
+				Method that valdates user password input field.
+			</summary>
+			<param name="password">
+				parameter that refers to the input user's password.
+			</param>
+			<returns>
+				true if the user password format correct.
+				false otherwise.
+			</returns>
+		</CheckPassword>
+		
+		
+		<ITransfer>
+			<summary>
+				Representing contract of transfer classes.
+			</summary>
+		</ITransfer>
+
+		<Create>
+			<summary>
+				Method that creates a transfer type from list of entity types.
+			</summary>
+			<param name="entities">
+				parameter that refers to list of entity types.
+			</param>
+			<returns>
+				transfer type to represent more information to user.
+			</returns>	
+		</Create>
+		<RetrieveAllTransfer>
+			<summary>
+				Method that applies create transfer method on all type's records.
+			</summary>
+			<returns>
+				IEnumerable of transfer types to represent more information to user.
+			</returns>
+		</RetrieveAllTransfer>
+		
+		
+		<ITransferEntity>
+			<summary>
+				Representing contract of transfer entity classes.
+			</summary>
+		</ITransferEntity>
+
+		
+		<IValidater>
+			<summary>
+				Representing contract of validater classes.
+			</summary>
+		</IValidater>
+
+		<CheckAttribute>
+			<summary>
+				Method that validates any input field in the application. 
+			</summary>
+			<param name="attribute">
+				parameter that refers to the input field's value.
+			</param>
+			<param name="length">
+				parameter that refers to the input field's length.
+			</param>
+			<returns>
+				true if the input field is:
+					1- Not null.
+					2- Not empty.
+					3- Don't exceed the input length.
+				false otherwise.
+			</returns>
+		</CheckAttribute>
+		<CheckRecord>
+			<summary>
+				Method that validates a complete record from any entity in the application.
+			</summary>
+			<returns>
+				true if the all attributes are correctly enetered.
+				false otherwise.
+			</returns>
+		</CheckRecord>
+		<Check>
+			<summary>
+				Method that validates the format of record's fields. 
+			</summary>
+			<returns>
+				textual message that represent status of input operation (successful, error).
+			</returns>
+		</Check>
+		
+		
+		<IValidaterEntity>
+			<summary>
+				Representing contract of validater entity classes.
+			</summary>
+		</IValidaterEntity>
+
+	</members>
+</docs>

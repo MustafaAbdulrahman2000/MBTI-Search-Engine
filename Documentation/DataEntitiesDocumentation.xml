@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<docs>
+	<members name="data">
+		<CharacterFictionalEntity>
+			<summary>
+				Model Fictional Character table in the database.
+			</summary>
+		</CharacterFictionalEntity>
+		<CharacterRealEntity>
+			<summary>
+				Model Real Character table in the database.
+			</summary>
+		</CharacterRealEntity>
+		<QuestionEntity>
+			<summary>
+				Model Question table in the database.
+			</summary>
+		</QuestionEntity>
+		<TestEntity>
+			<summary>
+				Model Test table in the database.
+			</summary>
+		</TestEntity>
+		<TestQuestionEntity>
+			<summary>
+				Model Test Question table in the database.
+			</summary>
+		</TestQuestionEntity>
+
+		<TypeCategoryEntity>
+			<summary>
+				Model Type Category table in the database.
+			</summary>
+		</TypeCategoryEntity>
+		<TypeComparisonDetailsEntity>
+			<summary>
+				Model Type Comparison Details table in the database.
+			</summary>
+		</TypeComparisonDetailsEntity>
+		<TypeComparisonEntity>
+			<summary>
+				Model Type Comparison table in the database.
+			</summary>
+		</TypeComparisonEntity>
+		<TypeDetailsEntity>
+			<summary>
+				Model Type Details table in the database.
+			</summary>
+		</TypeDetailsEntity>
+		<TypeEntity>
+			<summary>
+				Model MBTI Type table in the database.
+			</summary>
+		</TypeEntity>
+
+		<TypeMatcherEntity>
+			<summary>
+				Model Type Matcher table in the database.
+			</summary>
+		</TypeMatcherEntity>
+		<UserAccountEntity>
+			<summary>
+				Model User Account table in the database.
+			</summary>
+		</UserAccountEntity>
+		<UserProfileEntity>
+			<summary>
+				Model User Profile table in the database.
+			</summary>
+		</UserProfileEntity>
+		<UserRatioEntity>
+			<summary>
+				Model User Ratio table in the database.
+			</summary>
+		</UserRatioEntity>
+
+	</members>
+</docs>

@@ -1,0 +1,681 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<docs>
+	<members name="static-classes">
+		
+		<ComparisonHandler>
+			<summary>
+				Performing operations of comparison user controls.
+			</summary>	
+		</ComparisonHandler>
+		
+		<GetTypeId>
+			<summary>
+				Method that get personality type id from database. 
+			</summary>
+			<param name="type">
+				parameter that refers to personality type code.
+			</param>
+			<returns>
+				personality type id that corresponds to input type code.
+			</returns>
+		</GetTypeId>
+		<GetTypeOpinion>
+			<summary>
+				Method that get a specific type opinion on a specific comparison topic.
+			</summary>
+			<param name="comparison">
+				parameter that refers to the required comparison topic numer.
+			</param>
+			<param name="type">
+				parameter that refers to the required personality type code.
+			</param>
+			<returns>
+				opinion of the inuput type on the input comparison topic.
+			</returns>
+		</GetTypeOpinion>
+		<GetComparisonTitle>
+			<summary>
+				Method that get a specific comparison's title of a specific topic.
+			</summary>
+			<param name="comparison">
+				parameter that refers to the required comparison topic number.
+			</param>
+			<returns>
+				comparison topic's title.
+			</returns>
+		</GetComparisonTitle>
+		
+		
+		<DatabaseConnector>
+			<summary>
+				Performing main operations of database.
+			</summary>
+		</DatabaseConnector>
+		
+		<GetEntity1>
+			<summary>
+				Method that get some entity value from the database based on textual input value.
+			</summary>
+			<param name="db">
+				parameter that refers to the retrieved entity type. 
+			</param>
+			<param name="text">
+				parameter that refers to the textual value that is used to retrieve the entity.
+			</param>
+			<returns>
+				entity type that can connect with database.
+			</returns>
+		</GetEntity1>
+		<GetEntity2>
+			<summary>
+				Method that get some entity value from the database based on numerical input value.
+			</summary>
+			<param name="db">
+				parameter that refers to the required entity type.
+			</param>
+			<param name="id">
+				parameter that refers to the numerical value that is used to retrieve the entity.
+			</param>
+			<returns>
+				entity type that can connect with database.
+			</returns>
+		</GetEntity2>
+		<AddEntity>
+			<summary>
+				Method that adds a new record in database table by using the corresponding EF entity.
+			</summary>
+			<param name="db">
+				parameter that refers to the required entity type.
+			</param>
+		</AddEntity>
+		<UpdateEntity>
+			<summary>
+				Method that updates a record in database table by using the corresponding EF entity.
+			</summary>
+			<param name="db">
+				parameter that refers to the required entity type.
+			</param>
+		</UpdateEntity>
+		<DeleteEntity>
+			<summary>
+				Method that deletes a record in database table by using the corresponding EF entity.
+			</summary>
+			<param name="db">
+				parameter that refers to the required entity type.
+			</param>
+		</DeleteEntity>
+		<GetLastId>
+			<summary>
+				Method that gets the last id from database table by using the corresponding EF entity.
+			</summary>
+			<param name="db">
+				parameter that refers to the required entity type.
+			</param>
+		</GetLastId>
+		
+		
+		<LoginHandler>
+			<summary>
+				Performing operations of log in user control.
+			</summary>
+		</LoginHandler>
+
+		<LogIn_000>
+			<summary>
+				Method that checks if the user information in the initial static input data or not.
+			</summary>
+			<param name="userName">
+				parameter that refers to the user's name.
+			</param>
+			<param name="userPassword">
+				parameter that refers to the user's password.
+			</param>
+			<returns>
+				true if the user information not in the initial data, false otherwise.
+			</returns>
+		</LogIn_000>
+		<LogIn_001>
+			<summary>
+				Method that handles log in operation for initial users.
+			</summary>
+			<param name="userName">
+				parameter that refers to the user's name.
+			</param>
+			<param name="userPassword">
+				parameter that refers to the user's password.
+			</param>
+			<returns>
+				bool value that refers to the operation status.
+				string value that refers to the status message.
+			</returns>
+		</LogIn_001>
+		<LogIn_002>
+			<summary>
+				Method that handles log in operation for non-initial users.
+			</summary>
+			<param name="userName">
+				parameter that refers to the user's name.
+			</param>
+			<param name="userPassword">
+				parameter that refers to the user's password.
+			</param>
+			<returns>
+				bool value that refers to the operation status.
+				string value that refers to the status message.
+			</returns>
+		</LogIn_002>
+		<LogInValidation>
+			<summary>
+				Method that checks input user information before sending it to database to check their.
+			</summary>
+			<param name="userName">
+				parameter that refers to the user's name.
+			</param>
+			<param name="userPassword">
+				parameter that refers to the user's password.
+			</param>
+			<returns>
+				bool value that refers to the operation status.
+				string value that refers to the status message.
+			</returns>
+		</LogInValidation>
+		<CheckExistenceUserNameAndPassword>
+			<summary>
+				Method that checks if the user information is existing in the database or not.
+			</summary>
+			<param name="userName">
+				parameter that refers to the user's name.
+			</param>
+			<param name="userPassword">
+				parameter that refers to the user's password.
+			</param>
+			<returns>
+				true if the user name and password are existing in the database, false otherwise.
+			</returns>
+		</CheckExistenceUserNameAndPassword>
+		
+		
+		<ProfileHandler>
+			<summary>
+				Performing operations of profile manager user controls.
+			</summary>
+		</ProfileHandler>
+
+		<CheckProfileInfo_001>
+			<summary>
+				Method that checks if the first page's information of profile manager correct or not.
+			</summary>
+			<param name="entity">
+				parameter that refers to the input profile entity that holds profile information.
+			</param>
+			<returns>
+				bool value that refers to the operation status.
+				string value that refers to the status message.
+			</returns>
+		</CheckProfileInfo_001>
+		<CheckProfileInfo_002>
+			<summary>
+				Method that checks if the second page's information of profile manager correct or not.
+			</summary>
+			<param name="entity">
+				parameter that refers to the input entity that holds profile information.
+			</param>
+			<param name="entity1">
+				parameter that refers to the input entity that holds account information
+			</param>
+			<returns>
+				bool value that refers to the operation status.
+				string value that refers to the status message.
+			</returns>
+		</CheckProfileInfo_002>
+		<CheckProfileInfo_003>
+			<summary>
+				Method that checks if the third page's information of profile manager correct or not.
+			</summary>
+			<param name="entity">
+				parameter that refers to the input profile entity that holds profile information.
+			</param>
+			<returns>
+				bool value that refers to the operation status.
+				string value that refers to the status message.
+			</returns>
+		</CheckProfileInfo_003>
+		
+		
+		<RegisterationHandler>
+			<summary>
+				Performing operations of registeration controls.
+			</summary>
+		</RegisterationHandler>
+
+		<ValidateRegisterationPage_001>
+			<summary>
+				Method that checks if the first page's information of the registeration form correct or not.
+			</summary>
+			<param name="name">
+				parameter that refers to the user's real name.
+			</param>
+			<param name="address">
+				parameter that refers to the user's address.
+			</param>
+			<param name="gender">
+				parameter that refers to the user's gender.
+			</param>
+			<returns>
+				bool value that refers to the operation status.
+				string value that refers to the status message.
+			</returns>
+		</ValidateRegisterationPage_001>
+		<ValidateRegisterationPage_002>
+			<summary>
+				Method that checks if the second page's information of the registeration form correct or not.
+			</summary>
+			<param name="phone">
+				parameter that refers to the user' phone number.
+			</param>
+			<param name="email">
+				parameter that refers to the user' email.
+			</param>
+			<param name="userName">
+				parameter that refers to the user' account name.
+			</param>
+			<param name="userPassword">
+				parameter that refers to the user' account password.
+			</param>
+			<returns>
+				bool value that refers to the operation status.
+				string value that refers to the status message.
+			</returns>
+		</ValidateRegisterationPage_002>
+		<ValidateRegisterationPage_003>
+			<summary>
+				Method that checks if the third page's information of the registeration form correct or not.
+			</summary>
+			<param name="education">
+				parameter that refers to the user's education level.
+			</param>
+			<param name="job">
+				parameter that refers to the user's job title.
+			</param>
+			<param name="maritalStatus">
+				parameter that refers to the user's marital status.
+			</param>
+			<returns>
+				bool value that refers to the operation status.
+				string value that refers to the status message.
+			</returns>
+		</ValidateRegisterationPage_003>
+		<Register>
+			<summary>
+				Method that applies the actual registeration and profile creation.
+			</summary>
+			<param name="profile">
+				parameter that refers to the entity that holds profile's information.
+			</param>
+			<param name="account">
+				parameter that refers to the entity that holds account's information.
+			</param>
+		</Register>
+		<Register1>
+			<summary>
+				Method that set user input values of first page in an profile entity.
+			</summary>
+			<param name="entity">
+				parameter that refers to the entity that will hold user profile's information.
+			</param>
+			<param name="name">
+				parameter that refers to the user's real name.
+			</param>
+			<param name="date">
+				parameter that refers to the user's birth date.
+			</param>
+			<param name="address">
+				parameter that refers to the user's address.
+			</param>
+			<param name="gender">
+				parameter that refers to the user's gender.
+			</param>
+			<returns>
+				entity that holds first page's user input information.
+			</returns>
+		</Register1>
+		<Register2A>
+			<summary>
+				Method that set user input values of second page in an profile entity.
+			</summary>
+			<param name="entity">
+				parameter that refers to the entity that will hold user profile's information.
+			</param>
+			<param name="phone">
+				parameter that refers to the user's phone number.
+			</param>
+			<param name="email">
+				parameter that refers to the user's email.
+			</param>
+			<returns>
+				entity that holds second page's user profile input information.
+			</returns>
+		</Register2A>
+		<Register2B>
+			<summary>
+				Method that set user account input values of second page in an account entity.
+			</summary>
+			<param name="entity">
+				parameter that refers to the entity that will hold user account's information.
+			</param>
+			<param name="name">
+				parameter that refers to the user's account name.
+			</param>
+			<param name="password">
+				parameter that refers to the user's account password.
+			</param>
+			<returns>
+				entity that holds second page's user account input information.
+			</returns>
+		</Register2B>
+		<Register3>
+			<summary>
+				Method that set user input values of third page in an profile entity.
+			</summary>
+			<param name="entity">
+				parameter that refers to the entity that will hold user profile's information.
+			</param>
+			<param name="entity1">
+				parameter that refers to the entity that will hold user account's information.
+			</param>
+			<param name="education">
+				parameter that refers to the user's education level.
+			</param>
+			<param name="job">
+				parameter that refers to the user's job title.
+			</param>
+			<param name="maritalStatus">
+				parameter that refers to the user's marital status.
+			</param>
+			<returns>
+				profile entity that holds all profile information.
+				account entity that holds all account information.
+			</returns>
+		</Register3>
+		
+		
+		<SearchEngineHandler>
+			<summary>
+				Performing operations of MBTI characters search engine controls.
+			</summary>
+		</SearchEngineHandler>
+
+		<GetTypeNumber>
+			<summary>
+				Method that get personality type number based on personality type code.
+			</summary>
+			<param name="type">
+				parameter that refers to the personality type's code.
+			</param>
+			<returns>
+				int that refers to the personality type number.
+			</returns>
+		</GetTypeNumber>
+		<GetTypeCode>
+			<summary>
+				Method that get the personality type code based on personality type number. 
+			</summary>
+			<param name="type">
+				parameter that refers to the personality type's number.
+			</param>
+			<returns>
+				string that refers to the personality type code.
+			</returns>
+		</GetTypeCode>
+		<RetrieveFilter>
+			<summary>
+				Method that rearranges fictional character entities based on some criteria.
+			</summary>
+			<param name="entities">
+				parameter that refers to fictional character entities.
+			</param>
+			<param name="text">
+				parameter that refers to criteria to rearrange entities based on.
+			</param>
+			<returns>
+				ordered IEnumerable of fictional character entities.
+			</returns>
+		</RetrieveFilter>
+		<SearchFictional>
+			<summary>
+				Method that searches for fictional character entities that contains to an input textual value.
+			</summary>
+			<param name="entities">
+				parameter that refers to fictional character entities.
+			</param>
+			<param name="text">
+				parameter that refers to user's input textual value.
+			</param>
+			<returns>
+				filtered IEnumerable of fictional character entities.
+			</returns>
+		</SearchFictional>
+		<RetrieveFilterReal>
+			<summary>
+				Method that rearranges real character entities based on some criteria.
+			</summary>
+			<param name="entities">
+				parameter that refers to real character entities.
+			</param>
+			<param name="text">
+				parameter that refers to criteria to rearrange entities based on.
+			</param>
+			<returns>
+				ordered IEnumerable of real character entities.
+			</returns>
+		</RetrieveFilterReal>
+		<RetrieveCategoryFilterReal>
+			<summary>
+				Method that filtered real character entities based on character's category value. 
+			</summary>
+			<param name="entities">
+				parameter that refers to real character entities.
+			</param>
+			<param name="text">
+				parameter that refers to character's category value.
+			</param>
+			<returns>
+				filtered IEnumerable of real character entities.
+			</returns>
+		</RetrieveCategoryFilterReal>
+		<SearchReal>
+			<summary>
+				Method that searches for real character entities that contains to an input textual value.
+			</summary>
+			<param name="entities">
+				parameter that refers to real character entities.
+			</param>
+			<param name="text">
+				parameter that refers to user's input textual value.
+			</param>
+			<returns>
+				filtered IEnumerable of real character entities.
+			</returns>
+		</SearchReal>
+		
+		
+		<TestAnalyzer>
+			<summary>
+				Performing operations of personality test analysis.
+			</summary>
+		</TestAnalyzer>
+
+		<CombineTestWithAnswers>
+			<summary>
+				Methods that combines test's questions with corresponding answers.
+			</summary>
+			<param name="questions">
+				parameter that refers to the personality test's question entities.
+			</param>
+			<param name="answers">
+				parameter that refers to the personality test's answers that correspond to questions.
+			</param>
+			<returns>
+				IEnumerable of question data transfer entities that hold questions and corresponding answers.
+			</returns>
+		</CombineTestWithAnswers>
+		<RetreiveQuestionBatch>
+			<summary>
+				Method that retrieve a batch's questions based on personality component number.
+			</summary>
+			<param name="answers">
+				parameter that refers to question data transfer entities that hold test questions and answers. 
+			</param>
+			<param name="personalityComponent">
+				parameter that refers to personality component number.
+				<list type="bullet">
+					<item>
+						<term>
+							1
+						</term>
+						<description>
+							refers to IE personality component.
+							I: Introvert.
+							E: Entrovert.
+						</description>
+					</item>
+					<item>
+						<term>
+							2
+						</term>
+						<description>
+							referes to NS personality component.
+							N: Innovation.
+							S: Sensing.
+						</description>
+					</item>
+					<item>
+						<term>
+							3
+						</term>
+						<description>
+							refers to TF personality component.
+							T: Thinking.
+							F: Feeling.
+						</description>
+					</item>
+					<item>
+						<term>
+							4
+						</term>
+						<description>
+							refers to JP personality component.
+							J: Judger.
+							P: Perceiver.
+						</description>
+					</item>
+				</list>
+			</param>
+			<returns>
+				IEnumerable of questions and answers of a specific personality component.
+			</returns>
+		</RetreiveQuestionBatch>
+		<AnalyzePersonalityType>
+			<summary>
+				Method that analyzes the user's personality type based on his answers on the test's questions.
+			</summary>
+			<param name="answers">
+				parameter that refers to the personality test's questions and corresponding answers.
+			</param>
+			<returns>
+				personality type code that consisting of 4 characters.
+			</returns>
+		</AnalyzePersonalityType>
+		<AnalyzePersonalityRatios>
+			<summary>
+				Method that analyzes ratios of personality components.
+			</summary>
+			<param name="answers">
+				parameter that refers to the personality test's questions and corresponding answers.
+			</param>
+			<returns>
+				personality components' 8 decimal ratios.
+			</returns>
+		</AnalyzePersonalityRatios>
+		
+		
+		<TestBuilder>
+			<summary>
+				Performing operations of personality test building.
+			</summary>
+		</TestBuilder>
+
+		<BuildTest>
+			<summary>
+				Method that build personality test structure.
+			</summary>
+			<returns>
+				IEnumerable of personality test ordered questions.
+			</returns>
+		</BuildTest>
+		
+		
+		<TestResultPresenter>
+			<summary>
+				Performing operations of test result representing.
+			</summary>
+		</TestResultPresenter>
+
+		<RetreiveTypeInformation>
+			<summary>
+				Method that retrieve personality test's type information to be represented. 
+			</summary>
+			<param name="personalityType">
+				parameter that refers to the personality type.
+			</param>
+			<returns>
+				Input type's detailed information.
+			</returns>
+		</RetreiveTypeInformation>
+		<RetrieveRatios>
+			<summary>
+				Method that retrieves a specific user's personality type's component ratios. 
+			</summary>
+			<param name="id">
+				parameter that refers to the required user's id.
+			</param>
+			<returns>
+				Array of personality type's component ratios.
+			</returns>
+		</RetrieveRatios>
+		
+		
+		<Transfer>
+			<summary>
+				Performing operations of transfer from entity type to transfer type.
+			</summary>
+		</Transfer>
+
+		<Create>
+			<summary>
+				Method that creates type transfer from type entity.
+			</summary>
+			<param name="transfer">
+				parameter that refers to the input transfer type.
+			</param>
+			<param name="entities">
+				parameter that refers to the input entity types.
+			</param>
+			<returns>
+				Transfer type that is represented to the user.
+			</returns>                
+		</Create>
+		<RetrieveAll>
+			<summary>
+				Method that retrieves all transfer types from a specific transfer type.
+			</summary>
+			<param name="transfer">
+				parameter that refers to the input transfer type.
+			</param>
+			<returns>
+				IEnumerable of transfer types from a specific transfer type.
+			</returns>
+		</RetrieveAll>
+		
+	</members>
+</docs>

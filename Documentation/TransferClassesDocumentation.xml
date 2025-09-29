@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<docs>
+	<members name="transfer">
+		
+		<FictionalCharacterTransfer>
+			<summary>
+				Performing transfer operations on Character Fictional Entity.
+			</summary>
+		</FictionalCharacterTransfer>
+		<RealCharacterTransfer>
+			<summary>
+				Performing transfer operations on Character Real Entity.
+			</summary>
+		</RealCharacterTransfer>
+		<TypeComparisonTransfer>
+			<summary>
+				Performing transfer operations on Type Comparison Entities.
+			</summary>
+		</TypeComparisonTransfer>
+		<TypeTransfer>
+			<summary>
+				Performing transfer operations on Type Entities.
+			</summary>
+		</TypeTransfer>
+		<UserProfileTransfer>
+			<summary>
+				Performing transfer operations on User Entities.
+			</summary>
+		</UserProfileTransfer>
+		
+	</members>
+</docs>

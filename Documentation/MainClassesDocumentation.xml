@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<docs>
+	<members name="main-classes">
+
+		<ComparisonBehavior>
+			<summary>
+				Performing main database connector interface operations on Type Comparison Entity.
+			</summary>
+		</ComparisonBehavior>
+		<FictionalCharacterBehavior>
+			<summary>
+				Performing main database connector interface operations on Character Fictional Entity.
+			</summary>
+		</FictionalCharacterBehavior>
+		<QuestionBehavior>
+			<summary>
+				Performing main database connector interface operations on Question Entity.
+			</summary>
+		</QuestionBehavior>
+		<RealCharacterBehavior>
+			<summary>
+				Performing main database connector interface operations on Character Real Entity.
+			</summary>
+		</RealCharacterBehavior>
+
+		<TypeBehavior>
+			<summary>
+				Performing main database connector interface operations on Type Entity.
+			</summary>
+		</TypeBehavior>
+		<TypeCategoryBehavior>
+			<summary>
+				Performing main database connector interface operations on Type Category Entity.
+			</summary>
+		</TypeCategoryBehavior>
+		<TypeComparisonDetailsBehavior>
+			<summary>
+				Performing main database connector interface operations on Type Comparison Details Entity.
+			</summary>
+		</TypeComparisonDetailsBehavior>
+		<TypeDetailsBehavior>
+			<summary>
+				Performing main database connector interface operations on Type Details Entity.
+			</summary>
+		</TypeDetailsBehavior>
+
+		<UserAccountBehavior>
+			<summary>
+				Performing main database connector interface operations on User Account Entity.
+			</summary>
+		</UserAccountBehavior>
+		<UserProfileBehavior>
+			<summary>
+				Performing main database connector interface operations on User Profile Entity.
+			</summary>
+		</UserProfileBehavior>
+		<UserRatioBehavior>
+			<summary>
+				Performing main database connector interface operations on User Ratio Entity.
+			</summary>
+		</UserRatioBehavior>
+		
+	</members>
+</docs>

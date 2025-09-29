@@ -1,0 +1,79 @@
+﻿<?xml version= '1.0'  encoding= 'utf-8'  ?>
+<docs>
+	<members name= 'configuration' >
+	
+		<CharacterFictionalEntityTypeConfiguration>
+			<summary>	
+				Configure properties of Character Fictional Entity
+			</summary>
+		</CharacterFictionalEntityTypeConfiguration>
+		<CharacterRealEntityTypeConfiguration>
+			<summary>
+				Configure properties of Character Real Entity
+			</summary>
+		</CharacterRealEntityTypeConfiguration>
+		<QuestionEntityTypeConfiguration>
+			<summary>		
+				Configure properties of Question Entity
+			</summary>
+		</QuestionEntityTypeConfiguration>
+		<TestEntityTypeConfiguration>
+			<summary>		
+				Configure properties of Test Entity
+			</summary>
+		</TestEntityTypeConfiguration>
+		<TestQuestionEntityTypeConfiguration>
+			<summary>	
+				Configure properties of Test Questions Entity
+			</summary>
+		</TestQuestionEntityTypeConfiguration>
+	
+		<TypeCategoryEntityTypeConfiguration>
+			<summary>		
+				Configure properties of Type Category Entity
+			</summary>
+		</TypeCategoryEntityTypeConfiguration>
+		<TypeComparisonDetailsEntityTypeConfiguration>
+			<summary>		
+				Configure properties of Type Comparison Details Entity
+			</summary>
+		</TypeComparisonDetailsEntityTypeConfiguration>
+		<TypeComparisonEntityTypeConfiguration >
+			<summary>
+				Configure properties of Type Comparison Entity
+			</summary>
+		</TypeComparisonEntityTypeConfiguration>
+		<TypeDetailsEntityTypeConfiguration>
+			<summary>	
+				Configure properties of Type Details Entity
+			</summary>
+		</TypeDetailsEntityTypeConfiguration>
+		<TypeEntityTypeConfiguration>
+			<summary>		
+				Configure properties of Type Entity
+			</summary>
+		</TypeEntityTypeConfiguration>
+	
+		<TypeMatcherEntityTypeConfiguration>
+			<summary>	
+				Configure properties of Type Matcher Entity
+			</summary>
+		</TypeMatcherEntityTypeConfiguration>
+		<UserAccountEntityTypeConfiguration>
+			<summary>
+				Configure properties of User Account Entity
+			</summary>
+		</UserAccountEntityTypeConfiguration>
+		<UserProfileEntityTypeConfiguration>
+			<summary>	
+				Configure properties of User Profile Entity
+			</summary>
+		</UserProfileEntityTypeConfiguration>
+		<UserRatioEntityTypeConfiguration>
+			<summary>
+				Configure properties of User Ratio Entity
+			</summary>
+		</UserRatioEntityTypeConfiguration>
+	
+</members>
+</docs>

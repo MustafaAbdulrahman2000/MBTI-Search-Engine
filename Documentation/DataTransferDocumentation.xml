@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<docs>
+	<members name="data-transfer">
+		
+		<ComparisonsDataTransfer>
+			<summary>
+				Create data transfer type to hold all comparison information.
+			</summary>
+		</ComparisonsDataTransfer>
+		<FictionalCharacterDataTransfer>
+			<summary>
+				Create data transfer type to hold all fictional characters information.
+			</summary>
+		</FictionalCharacterDataTransfer>
+		<QuestionDataTransfer>
+			<summary>
+				Create data transfer type to hold all test questions information.
+			</summary>
+		</QuestionDataTransfer>
+		<RealCharacterDataTransfer>
+			<summary>
+				Create data transfer type to hold all real characters information.
+			</summary>
+		</RealCharacterDataTransfer>
+		<TypeDataTransfer>
+			<summary>
+				Create data transfer type to hold all MBTI type information.
+			</summary>
+		</TypeDataTransfer>
+		<UserProfileDataTransfer>
+			<summary>
+				Create data transfer type to hold all user profile information.
+			</summary>
+		</UserProfileDataTransfer>
+		
+	</members>
+</docs>

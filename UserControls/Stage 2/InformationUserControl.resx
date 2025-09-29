@@ -1,0 +1,72 @@
+﻿<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="label10.Text" xml:space="preserve">
+    <value>المقياس الأخير هو مقياس مدى عفوية الشخص وعدم الحاجة لتخطيط كل شىء مقابل الحاجة للتخطيط والحرص على عدم حصول أى مفاجائات. يرمز للعفوية بحرف P من كلمة Perceiving أى عفوى ومتقبل لكل ما يمكن أن يحدث، ويرمز للحاجة للتخطيط بحرف J من كلمة Judging أى يصدر الأحكام على الأشياء والمقصود بها هو التخطيط قدر الإمكان لكل شىء كما تعنى فى بعض الأحيان الحكم على الأشياء والأشخاص.</value>
+  </data>
+  <data name="label2.Text" xml:space="preserve">
+    <value> ما هو إختبار ال MBTI؟ إنه الإختبار الأكثر الدقة لتحديد نمط الشخصية على الإطلاق!
+
+إختبار ال MBTI هو إختبار للشخصية، وضع الأساس له عالم النفس ’كارل چونج’ ثم أكمل عمله عالما النفس مايرز وبريجز وعملا على تصميم إختبار للشخصية بناء على ما إكتشفه ’كارل چونج’ وُسمى MBTI وهو إختصار ل Myers Briggs Type Indicator وهو يقسم جميع الأشخاص لستةَ عشر نمط شخصية.
+
+كيف يقوم الإختبار بقياس الشخصية؟
+
+يقوم الإختبار بقياس أربعة مقاييس أساسية هى:</value>
+  </data>
+</root>

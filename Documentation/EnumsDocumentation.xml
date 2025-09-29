@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<docs>
+	<members name="enums">
+		
+		<FictionalCharacterErrorsEnum>
+			<summary>
+				Representing fictional character errors.
+			</summary>
+		</FictionalCharacterErrorsEnum>
+		<FictionalCharacterFilterationOptionsEnum>
+			<summary>
+				Representing fictional character filter options.
+			</summary>
+		</FictionalCharacterFilterationOptionsEnum>
+		<LogInErrorsEnum>
+			<summary>
+				Representing log in operations' errors.
+			</summary>
+		</LogInErrorsEnum>
+		<MessageFormEnum>
+			<summary>
+				Representing form message's types.
+			</summary>
+		</MessageFormEnum>
+		<PersonalityTypeComponentsEnum>
+			<summary>
+				Representing MBTI type components.
+			</summary>
+		</PersonalityTypeComponentsEnum>
+
+		<PersonalityTypesEnum>
+			<summary>
+				Representing MBTI types.
+			</summary>
+		</PersonalityTypesEnum>
+		<RealCharacterErrorsEnum>
+			<summary>
+				Representing real character errors.
+			</summary>
+		</RealCharacterErrorsEnum>
+		<RealCharacterFilterationOptionsEnum>
+			<summary>
+				Representing fictional character filter options.
+			</summary>
+		</RealCharacterFilterationOptionsEnum>
+		<RegisterationErrorsEnum>
+			<summary>
+				Representing registeration's errors.
+			</summary>
+		</RegisterationErrorsEnum>
+		
+	</members>
+</docs>
